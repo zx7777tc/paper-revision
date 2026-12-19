@@ -1,0 +1,10 @@
+# shell scripts must stay LF so they run under bash on Windows (Git Bash)
+*.sh text eol=lf
+*.py text eol=lf
+
+# PowerShell scripts may be CRLF on Windows
+*.ps1 text eol=crlf
+
+# LaTeX sources: keep line endings as authored
+*.tex text
+*.md text
