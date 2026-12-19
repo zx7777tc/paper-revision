@@ -1,0 +1,21 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.out
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.xdv
+__pycache__/
+*.pyc
+
+# keep final PDFs out of version control too (rebuild with latexmk)
+*.pdf

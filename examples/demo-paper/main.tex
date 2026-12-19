@@ -1,0 +1,23 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{xcolor}
+
+% ---- 红字过稿开关 ----------------------------------------------------------
+% 审校：保留这一行，新增/改写句以红字显示
+% 预览终稿：临时注释这一行，全篇立刻变纯黑
+% 正式验收：逐句确认后彻底删除源码里的 \red{...} 包装（含空花括号 {}）
+\newcommand{\draftmode}{}
+\newcommand{\red}[1]{\ifdefined\draftmode\textcolor{red}{#1}\else#1\fi}
+% ---------------------------------------------------------------------------
+
+\title{Cache Policy Notes: A Demo Paper for the paper-revision Workflow}
+\author{Demo Author}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{sections/evaluation}
+
+\end{document}

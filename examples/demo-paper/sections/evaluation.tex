@@ -1,0 +1,30 @@
+\section{Evaluation}
+\label{sec:eval}
+
+We evaluate both policies on a fixed request trace.
+%
+Every request is issued once, so the comparison isolates the eviction rule.
+%
+Table~\ref{tab:cache} reports the cache hit rate for each policy.
+%
+Baseline-A keeps the most recently used entries, while the proposed policy also accounts for request frequency.
+%
+\red{The proposed policy improved the cache hit rate from 80.00\% to 85.00\%.}
+%
+This improvement equals 5 percentage points on the same trace.
+%
+\red{The measurement covers hit rates only, so we make no claim about request latency.}
+
+\begin{table}[t]
+\centering
+\caption{Cache hit rate under the same request trace.}
+\label{tab:cache}
+\begin{tabular}{lc}
+\toprule
+Policy & Cache hit rate (\%) \\
+\midrule
+Baseline-A & 80.00 \\
+Proposed   & \textbf{85.00} \\
+\bottomrule
+\end{tabular}
+\end{table}
